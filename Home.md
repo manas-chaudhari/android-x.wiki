@@ -2,7 +2,7 @@ Welcome to the android-x wiki!
 
 ## Next Steps:
 
-1. [x] Make EventService call async
+[x] 1. Make EventService call async
 1. Show progress bar, retry, data while loading
 
 
