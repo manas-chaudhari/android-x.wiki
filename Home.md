@@ -5,5 +5,5 @@ Welcome to the android-x wiki!
 1. [x] Make EventService call async
 1. [x] Show progress bar, retry, data while loading
 1. [x] Retrolambda
-1. Make Api call in EventService to fetch real data
-1. Display User Name and Repo Name
+1. [x] Make Api call in EventService to fetch real data
+1. [x] Display User Name and Repo Name
